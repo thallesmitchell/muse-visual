@@ -1,0 +1,14 @@
+interface:
+  display_name: Muse Visual
+  short_description: Crie carrosséis e imagens com o mascote Muse
+  default_prompt: Use $muse-visual para redesenhar este carrossel com o Muse e a identidade
+    clara do projeto.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
